@@ -1,0 +1,5 @@
+{
+  "name": "Auckland LibScout",
+  "description": "A tool for event organizers to find Auckland libraries with budget potential and generate AI-powered pitch emails.",
+  "requestFramePermissions": []
+}
